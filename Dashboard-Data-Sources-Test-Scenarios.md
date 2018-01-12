@@ -25,10 +25,15 @@
 
 - Test Scenario - 2
   - G: onAfter course progress data source injected
-  - W: When client call getData() method with valid request params. For eg, { 'identifier': do_1234, 'period': '7d' }
-  - T: It should make API call, parse API response and return promise value
+  - W: When client call getData() method with invalid request params. For eg, { 'identifier': {{do_1234}}, 'period': '7d' }
+  - T: It should make API call, and return promise value
 
 - Test Scenario - 3
   - G: onAfter course progress data source injected
-  - W: When client call getData() method with invalid request params. For eg, { 'identifier': {{do_1234}}, 'period': '7d' }
-  - T: It should make API call, and return promise value
+  - W: When client call getData() method with valid request params. For eg, { 'identifier': do_1234, 'period': '7d' }
+  - T: It should make API call, parse API response and return promise value
+
+- Test Scenario - 4
+  - G: onAfter API returns valid response 
+  - W: When getData() internally call parseResponse()
+  - T: parseResponse() should return required bucket data(course progress per user list)
