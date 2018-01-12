@@ -18,22 +18,52 @@
 
 ## Course progress data source
 
-- Test Scenario - 1
-  - G: onAfter course progress data source mocked
-  - W: When course progress data source injected in course progress controller or any other controller
-  - T: It should return instance of injected data source
-
 - Test Scenario - 2
-  - G: onAfter course progress data source injected
+  - G: onAfter course progress data source service injected / object is created
   - W: When client call getData() method with invalid request params. For eg, { 'identifier': {{do_1234}}, 'period': '7d' }
   - T: It should make API call, and return promise value
 
 - Test Scenario - 3
-  - G: onAfter course progress data source injected
+  - G: onAfter course progress data source service injected / object is created
   - W: When client call getData() method with valid request params. For eg, { 'identifier': do_1234, 'period': '7d' }
   - T: It should make API call, parse API response and return promise value
 
 - Test Scenario - 4
   - G: onAfter API returns valid response 
-  - W: When getData() internally call parseResponse()
-  - T: parseResponse() should return required bucket data(course progress per user list)
+  - W: When parseResponse() function invoked
+  - T: It should return required bucket data(course progress per user list)
+
+## Course consumption data source
+
+- Test Scenario - 2
+  - G: onAfter course consumption data source service injected / object is created
+  - W: When client call getData() method with invalid request params. For eg, { 'identifier': {{do_1234}}, 'period': '7d' }
+  - T: It should make API call, and return promise value
+
+- Test Scenario - 3
+  - G: onAfter course consumption data source service injected / object is created
+  - W: When client call getData() method with valid request params. For eg, { 'identifier': do_1234, 'period': '7d' }
+  - T: It should make API call, parse API response and return promise value
+
+- Test Scenario - 4
+  - G: onAfter API returns valid response 
+  - W: When parseResponse() function invoked
+  - T: It should return required bucket data(course progress per user list)
+
+
+## Org consumption data source 
+
+- Test Scenario - 2
+  - G: onAfter org consumption data source service injected / object is created
+  - W: When client call getData() method with invalid request params. For eg, { 'identifier': {{do_1234}}, 'period': '7d' }
+  - T: It should make API call, and return promise value
+
+- Test Scenario - 3
+  - G: onAfter org consumption data source service injected / object is created
+  - W: When client call getData() method with valid request params. For eg, { 'identifier': do_1234, 'period': '7d' }
+  - T: It should make API call, parse API response and return promise value
+
+- Test Scenario - 4
+  - G: onAfter API returns valid response 
+  - W: When parseResponse() function invoked
+  - T: It should return required data - graph series and block data
