@@ -3,13 +3,12 @@
  - W: (When) some action is carried out
  - T: (Then) a particular set of observable consequences should obtain
 
-##
 
 ## Query Service
 - Test Scenario - 1
   - G: Player App modules
   - W: When Player app is mocked
-  - T: Query service should be there
+  - T: Query service factory should be there
 
 - Test Scenario - 2
   - G: Player app is mocked
@@ -40,6 +39,11 @@
   - G: Player app is mocked
   - W: When createNewInstance() receive param as `downloadReport` only 
   - T: Query service should return new instance of `downloadReport` data source
+
+- Test Scenario - 8
+  - G: Player app is mocked
+  - W: When createNewInstance() receive param other than `courseProgress`, `courseConsumption`, `orgCreation`, `orgConsumption`,and `downloadReport`
+  - T: Query service should return error - `Invalid param. Data source not found`
 
 
 - Test Scenario - 1
