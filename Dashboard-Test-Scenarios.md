@@ -50,7 +50,7 @@
 - Test Scenario - 1
   - G: Player App modules
   - W: When Player app is mocked
-  - T: course progress data source service file should be loaded
+  - T: course progress data source service should be loaded
 
 - Test Scenario - 2
   - G: onAfter course progress data source service injected / object is created
@@ -72,7 +72,7 @@
 - Test Scenario - 1
   - G: Player App modules
   - W: When Player app is mocked
-  - T: course consumption data source service file should be loaded
+  - T: course consumption data source service should be loaded
 
 - Test Scenario - 2
   - G: onAfter course consumption data source service injected / object is created
@@ -95,7 +95,7 @@
 - Test Scenario - 1
   - G: Player App modules
   - W: When Player app is mocked
-  - T: org consumption data source service file should be loaded
+  - T: org consumption data source service should be loaded
 
 - Test Scenario - 2
   - G: onAfter org consumption data source service injected / object is created
