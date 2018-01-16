@@ -5,6 +5,43 @@
 
 ##
 
+## Query Service
+- Test Scenario - 1
+  - G: Player App modules
+  - W: When Player app is mocked
+  - T: Query service should be there
+
+- Test Scenario - 2
+  - G: Player app is mocked
+  - W: When queryService loaded 
+  - T: `courseProgress`, `courseConsumption`, `orgCreation`, `orgConsumption`,and `downloadReport` data source services should be injected
+
+- Test Scenario - 3
+  - G: Player app is mocked
+  - W: When createNewInstance() receive param as `courseProgress` only 
+  - T: Query service should return new instance of `courseProgress` data source
+
+- Test Scenario - 4
+  - G: Player app is mocked
+  - W: When createNewInstance() receive param as `courseConsumption` only 
+  - T: Query service should return new instance of `courseConsumption` data source
+
+- Test Scenario - 5
+  - G: Player app is mocked
+  - W: When createNewInstance() receive param as `orgCreation` only 
+  - T: Query service should return new instance of `orgCreation` data source
+
+- Test Scenario - 6
+  - G: Player app is mocked
+  - W: When createNewInstance() receive param as `orgConsumption` only 
+  - T: Query service should return new instance of `orgConsumption` data source
+
+- Test Scenario - 7
+  - G: Player app is mocked
+  - W: When createNewInstance() receive param as `downloadReport` only 
+  - T: Query service should return new instance of `downloadReport` data source
+
+
 - Test Scenario - 1
   - G: Player App modules
   - W: When Player app is mocked
