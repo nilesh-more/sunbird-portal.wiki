@@ -45,19 +45,12 @@
   - W: When createNewInstance() receive param other than `courseProgress`, `courseConsumption`, `orgCreation`, `orgConsumption`,and `downloadReport`
   - T: Query service should return error - `Invalid param. Data source not found`
 
+## Course progress data source
 
 - Test Scenario - 1
   - G: Player App modules
   - W: When Player app is mocked
-  - T: It should contain
-    - course progress data source service
-    - course consumption data source service
-    - org creation data source service
-    - org consumption data source service
-    - download report data source
-
-
-## Course progress data source
+  - T: course progress data source service file should be loaded
 
 - Test Scenario - 2
   - G: onAfter course progress data source service injected / object is created
@@ -76,6 +69,11 @@
 
 ## Course consumption data source
 
+- Test Scenario - 1
+  - G: Player App modules
+  - W: When Player app is mocked
+  - T: course consumption data source service file should be loaded
+
 - Test Scenario - 2
   - G: onAfter course consumption data source service injected / object is created
   - W: When client call getData() method with invalid request params. For eg, { 'identifier': {{do_1234}}, 'period': '7d' }
@@ -93,6 +91,11 @@
 
 
 ## Org consumption data source 
+
+- Test Scenario - 1
+  - G: Player App modules
+  - W: When Player app is mocked
+  - T: org consumption data source service file should be loaded
 
 - Test Scenario - 2
   - G: onAfter org consumption data source service injected / object is created
